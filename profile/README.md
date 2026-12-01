@@ -27,7 +27,7 @@ Choose a two-hour interactive webinar to work through the method, a four-hour wo
 
 ## Enterprise AI enablement
 
-We start with a Learning Needs Analysis. We look at how people work today, which data they can use, and who will own the result. The AI Opportunity Finder helps teams rank use cases. Data Readiness Levels (1 to 9) help them decide which are ready to build. [Enterprise engagements](https://aienablement.academy/enterprise?utm_source=github&utm_medium=referral&utm_campaign=academy_public_reference&utm_content=org_profile_readme)
+We start with a Learning Needs Analysis. We look at how people work today, which data they can use, and who will own the result. The AI Opportunity Finder helps teams rank use cases. [Enterprise engagements](https://aienablement.academy/enterprise?utm_source=github&utm_medium=referral&utm_campaign=academy_public_reference&utm_content=org_profile_readme)
 
 The **AI Leadership Offsite** gives senior leaders 14 hours to assess maturity, prioritize investments, agree on governance, and draft a 12-month implementation plan. The **AI Champions Program** starts early adopters on a four- to six-week bootcamp. Over a four- to twelve-month engagement, champions practise with colleagues, define what they own, and track adoption across teams. We also run team hackathons and advise on workflow design, implementation, and AI strategy. [Leadership Offsite](https://aienablement.academy/programs/ai-leadership-strategy-governance-transformation?utm_source=github&utm_medium=referral&utm_campaign=academy_public_reference&utm_content=org_profile_readme) · [AI Champions Program](https://aienablement.academy/programs/ai-champions-program?utm_source=github&utm_medium=referral&utm_campaign=academy_public_reference&utm_content=org_profile_readme)
 
@@ -40,7 +40,6 @@ The Impact Report records what the team built, how long the task took before and
 ## Open tools from the Academy
 
 - [Agentic Marketplace](https://github.com/AI-Enablement-Academy/agentic-marketplace) contains open agent skills for recruiting, building AI assistants, and finding AI use cases.
-- [Data Quality Studio](https://github.com/AI-Enablement-Academy/data-quality-studio) helps teams check data quality and readiness.
 - [Classification Bench](https://github.com/AI-Enablement-Academy/classification-bench) contains task schemas, prompt experiments, and offline scoring tools.
 
 [Academy guides and course outlines](https://github.com/AI-Enablement-Academy/ai-enablement-academy) · [Academy website](https://aienablement.academy/?utm_source=github&utm_medium=referral&utm_campaign=academy_public_reference&utm_content=org_profile_readme) · [All public website pages](https://github.com/AI-Enablement-Academy/ai-enablement-academy/blob/main/docs/website-index.md)
